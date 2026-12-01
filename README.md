@@ -1,6 +1,6 @@
 1,000 Trilingual Math Formulas E-Book (Tamil | English | Sinhala)
 
-An interactive, student-friendly web-based e-book containing 1,000 essential mathematics formulas available in Tamil, English, and Sinhala**.
+An interactive, student-friendly web-based e-book containing 1,000 essential mathematics formulas available in Tamil, English, and Sinhala.
  How It Was Built
 Data Collection & Structuring: Researched and compiled 1,000 math formulas using Microsoft Excel.
 CSV Integration: Converted the structured Excel dataset into a clean CSV format and connected it dynamically to the web interface.

@@ -13,5 +13,6 @@ Easy to Study: Clean layout designed for quick reference and exam preparation.
 
 ## Live E-Book
 Read the e-book online: https://1000-math-formulas4.netlify.app
+github link https://shanujan2006.github.io/1000-maths-trilingual-formulas-e-book/
 
          

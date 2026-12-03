@@ -16,4 +16,6 @@ Read the e-book online: https://1000-math-formulas4.netlify.app
 
 github link https://shanujan2006.github.io/1000-maths-trilingual-formulas-e-book/
 
+doi number: https://doi.org/10.5281/zenodo.24781134
+
          
